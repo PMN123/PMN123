@@ -2,6 +2,8 @@
 
 I study computer science and math at Purdue. I like statistics, accessible software and finding the smallest example that breaks my code.
 
+In the [demo gallery](https://pmn123.github.io/demo-lab/), you can [design a tactile chart](https://pmn123.github.io/demo-lab/raised/) or [catch a bug in a simulated overtime rule](https://pmn123.github.io/demo-lab/trapdoor/).
+
 ![A capsule orbits Earth, an open hand sweeps sideways, and a basketball arcs toward the rim.](art/trajectory.svg)
 
 ## Four people, 302 biomarkers
@@ -12,7 +14,7 @@ I tested it on public data from the four Inspiration4 astronauts. Even if a meas
 
 ## A swipe or a reach?
 
-I built [HandsFree](https://github.com/PMN123/handsfree-office-v2) for people who find a mouse hard to use. A left swipe should take you back a page. Reaching across the keyboard shouldn’t.
+I built [HandsFree](https://github.com/PMN123/handsfree-office-v2) for people who find a mouse hard to use. Swiping left with an open hand should take you back a page. Reaching across the keyboard shouldn’t.
 
 Fingertips can slip out of frame, so I started tracking all four knuckles together. On the [same 124 recorded swipes](https://github.com/PMN123/handsfree-office-v2/blob/main/docs/VIDEO_TESTS.md) replayed at 15 fps, the revised detector got **105 right, up from 54**.
 
