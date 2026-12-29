@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="title desc">
+  <title id="title">From orbit to the basket</title>
+  <desc id="desc">A capsule above the curve of Earth, a moving hand with four marked knuckles, and a basketball on its way to a hoop.</desc>
+  <defs>
+    <clipPath id="page"><rect width="1200" height="248" rx="16"/></clipPath>
+    <clipPath id="earth"><circle cx="65" cy="695" r="541"/></clipPath>
+    <clipPath id="ball"><circle r="47"/></clipPath>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <circle cx="2" cy="2" r="1.55" fill="#0f2536"/>
+    </pattern>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#fff4d9"/>
+    <path id="hand" d="M553 258 553 229Q553 221 544 214L482 168Q471 160 477 151Q484 142 499 148L534 164 514 83Q512 71 522 68Q533 65 537 78L553 131 548 51Q547 39 559 38Q570 38 571 50L578 127 587 40Q589 28 601 30Q611 32 609 45L602 132 625 68Q629 56 640 60Q650 64 645 77L624 154Q621 164 620 180Q618 201 604 220Q601 225 602 235L604 258Z"/>
+  </defs>
+  <g clip-path="url(#page)" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="1200" height="248" fill="#102638"/>
+    <g fill="#9cd9cd">
+      <circle cx="28" cy="75" r="2.3"/><circle cx="162" cy="31" r="2.3"/>
+      <circle cx="121" cy="108" r="2"/><circle cx="327" cy="29" r="2.3"/>
+      <circle cx="379" cy="152" r="2.4"/><circle cx="445" cy="65" r="2.6"/>
+      <circle cx="493" cy="24" r="2"/><circle cx="713" cy="50" r="2.1"/>
+      <circle cx="755" cy="194" r="2.6"/><circle cx="863" cy="143" r="2"/>
+      <circle cx="1042" cy="36" r="2.6"/><circle cx="1164" cy="56" r="2.4"/>
+    </g>
+    <use href="#star" x="81" y="45"/><use href="#star" x="369" y="75"/>
+    <use href="#star" x="783" y="78"/><use href="#star" x="998" y="153"/>
+    <g fill="none" stroke="#335369" stroke-width="2">
+      <path d="M-10 119Q101 103 212 142T415 263M676 253Q838 2 1115 73" stroke-dasharray="2 9"/>
+      <path d="M739 259 1205 198M847 258 1201 211M1042 258 1202 231"/>
+      <path d="M921 260C828 205 979 169 1209 184M839 257C754 196 971 156 1204 174"/>
+    </g>
+
+    <!-- Daylight at Earth's limb -->
+    <circle cx="65" cy="695" r="551" fill="#25596d" stroke="#356b7f" stroke-width="3"/>
+    <circle cx="65" cy="695" r="541" fill="#35858a"/>
+    <g clip-path="url(#earth)">
+      <path fill="#80caba" d="M-20 170 37 150 104 155 116 166 101 170 135 181 169 177 185 192 155 197 157 203 117 197 105 207 121 224 84 222 67 204 28 199 19 186-27 186ZM205 165 282 182 337 215 302 218 264 207 248 218 220 201 203 202 192 191 215 189ZM126 225 163 222 196 244 224 250 188 265 145 248Z"/>
+      <path fill="#1d5269" d="M-20 180Q137 180 312 255H-20Z" opacity=".5"/>
+      <path fill="url(#dots)" d="M-20 179Q132 180 300 260H-20Z" opacity=".65"/>
+      <g fill="none" stroke="#d7f1de" stroke-width="4">
+        <path d="M-4 168Q25 164 54 169M63 170 82 173M182 187Q220 197 239 208M254 215 271 222M31 221Q58 218 81 226"/>
+      </g>
+    </g>
+    <circle cx="65" cy="695" r="541" fill="none" stroke="#d3f8df" stroke-width="4"/>
+
+    <!-- One path across the three projects -->
+    <g fill="none" stroke="#ffb15e" stroke-width="3.4" stroke-dasharray="9 11">
+      <path d="M-19 236Q98 156 228 99C353 43 373 204 514 178"/>
+      <path d="M622 167C732 170 792 30 939 66Q1029 88 1092 145"/>
+    </g>
+
+    <!-- Capsule, with a flared heat shield and inset windows -->
+    <g transform="translate(229 95) rotate(-29)" stroke="#102638" stroke-width="3.5">
+      <path d="M-66-18H-42V18H-66Z" fill="#6fb7b2"/>
+      <path d="M-66-16H-78L-87-24V-5H-66M-66 5H-87V24L-78 16H-66" fill="#f8ae65"/>
+      <path d="M-51-43H-10Q5-43 33-27L47-17V17L33 27Q5 43-10 43H-51Z" fill="#fff1d3"/>
+      <path d="M-46 13Q1 26 46 2V17L31 28Q7 44-10 43H-45Z" fill="#7fc7bc" stroke="none"/>
+      <path d="M-44 27Q-8 35 14 33L-5 46H-45Z" fill="url(#dots)" stroke="none"/>
+      <path d="M-57-39Q-54-49-44-47L-39-44V44L-44 47Q-54 49-57 39Z" fill="#f5784a"/>
+      <path d="M-40-31H-24M-40 30H-24M34-24 31 22M45-17Q56-12 56 0T45 17Z" fill="#6caba8"/>
+      <rect x="-23" y="-27" width="28" height="52" rx="9" fill="#d2e6d3"/>
+      <rect x="-16" y="-20" width="14" height="15" rx="4" fill="#19374a"/>
+      <path d="M13-14 25-11V-1L13-2ZM13 6 25 4V13L13 16Z" fill="#19374a"/>
+      <path d="M-15 14H-5" fill="none"/>
+      <path d="M-102-12H-126M-99 0H-139M-102 12H-121" fill="none" stroke="#ffd392" stroke-width="3"/>
+    </g>
+
+    <!-- Sweep, with a landmark on each knuckle -->
+    <g fill="none" stroke="#367286" stroke-width="3">
+      <use href="#hand" transform="translate(-54 17) rotate(-9 580 235)" opacity=".48"/>
+      <use href="#hand" transform="translate(-26 6) rotate(-4 580 235)"/>
+    </g>
+    <use href="#hand" fill="#89cbbd" stroke="#102638" stroke-width="8"/>
+    <use href="#hand" fill="none" stroke="#e0f3dc" stroke-width="3.5"/>
+    <path d="M534 164Q551 170 559 190M551 217Q570 231 601 218L604 258H553Z" fill="none" stroke="#316978" stroke-width="3"/>
+    <path d="M528 160Q590 186 621 150L616 192 601 221 555 222 538 208 560 203Q559 181 528 160Z" fill="url(#dots)" opacity=".35"/>
+    <g fill="none" stroke="#1c4858" stroke-width="3.5">
+      <path d="M525 81 542 146 565 141 589 140 610 148 635 72M559 50 565 141M598 43 589 140"/>
+      <path d="M542 146 576 216 610 148M565 141 576 216 589 140M576 216 523 173 487 156"/>
+    </g>
+    <g fill="#ffae58" stroke="#102638" stroke-width="3.5">
+      <circle cx="542" cy="146" r="7.5"/><circle cx="565" cy="141" r="7.5"/>
+      <circle cx="589" cy="140" r="7.5"/><circle cx="610" cy="148" r="7.5"/>
+      <circle cx="576" cy="216" r="6"/>
+    </g>
+    <path d="M546 239 609 235 610 255H547Z" fill="#ff9156" stroke="#102638" stroke-width="4"/>
+    <path d="M656 104H718M704 91 719 104 704 117M665 116H682" fill="none" stroke="#ffefcf" stroke-width="4"/>
+
+    <!-- Hoop seen slightly from the side -->
+    <path d="M1140 59 1177 43V150L1140 158Z" fill="#28596a" stroke="#a6dccc" stroke-width="4"/>
+    <path d="M1142 100 1161 93V136L1142 142ZM1159 155V248" stroke="#6ca8a7" stroke-width="4" fill="none"/>
+    <path d="M1054 147Q1064 180 1070 207Q1092 215 1114 207L1131 147M1058 156 1084 210M1072 149 1106 209M1090 149 1117 194M1109 149 1123 173M1126 156 1101 210M1114 149 1080 209M1096 149 1067 194M1077 149 1062 173" stroke="#bde4d9" stroke-width="2.6" fill="none"/>
+    <ellipse cx="1092" cy="145" rx="41" ry="6" fill="#172f43" stroke="#ff9050" stroke-width="5"/>
+    <path d="M1132 145H1145" stroke="#ff9050" stroke-width="6"/>
+
+    <!-- Ball -->
+    <g transform="translate(937 66) rotate(-25)">
+      <circle r="51" fill="#102638"/>
+      <circle r="47" fill="#ff894e"/>
+      <g clip-path="url(#ball)">
+        <path d="M-52-9Q-13 44 50 4V55H-52Z" fill="#dd583b"/>
+        <path d="M-52-9Q-13 44 50 4V55H-52Z" fill="url(#dots)" opacity=".6"/>
+        <path d="M-47 0H47M0-47V47M-33-38Q2-4-34 38M34-38Q-2-4 34 38" stroke="#122d3f" stroke-width="4.2" fill="none"/>
+        <path d="M-38-19Q-31-34-14-40" fill="none" stroke="#ffcd80" stroke-width="4"/>
+      </g>
+    </g>
+  </g>
+</svg>

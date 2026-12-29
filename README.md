@@ -1,31 +1,25 @@
-# Hey, I’m Praniil
+# Hi, I’m Praniil
 
-I study computer science at Purdue. I built [BoilerPlanner](https://github.com/PMN123/BoilerPlanner) because every time I moved one class in my four-year plan, I had to check all the prerequisites again. Now I can drag a course to a different semester and see exactly what breaks.
+I study computer science and math at Purdue. I’m interested in quantitative research and accessible software.
 
-## What can you learn from four astronauts?
+![A capsule orbits Earth, an open hand sweeps sideways, and a basketball arcs toward the rim.](art/trajectory.svg)
 
-My independent project won [first place in NASA’s Artemis II Human Research Data Methodology Challenge](https://www.nasa.gov/hrp/winners-of-nasa-hrps-artemis-ii-data-methodology-challenge/).
+## Four people, 302 biomarkers
 
-I used public data from the four Inspiration4 crew members to study 302 biomarkers across seven time points. With four people, my exact two-sided sign-flip test could never produce a p-value below 0.125. I tracked how far each person’s measurements moved from their preflight baseline and when they returned to it.
+My [model for tracking changes after spaceflight](https://github.com/PMN123/artemis2-normative-modeling-n4) won [first place](https://www.nasa.gov/hrp/winners-of-nasa-hrps-artemis-ii-data-methodology-challenge/) in NASA’s Artemis II Human Research Data Methodology Challenge.
 
-[Python implementation](https://github.com/PMN123/artemis2-normative-modeling-n4) · [Results and limitations](https://github.com/PMN123/artemis2-normative-modeling-n4/blob/main/outputs/VALIDATION_REPORT.md)
+I tested it on public data from the four Inspiration4 astronauts. Even if a measurement rose for all four, my exact two-sided sign-flip test couldn’t get below *p* = 0.125. I [tracked each person over time](https://github.com/PMN123/artemis2-normative-modeling-n4/blob/main/outputs/VALIDATION_REPORT.md) to see how close their readings came to their own preflight baseline.
 
-## Try these in your browser
+## A swipe or a reach?
 
-| Demo | Something to try |
-| --- | --- |
-| [Go-around Lab](https://pmn123.github.io/go-around-lab/) | Replay a simulated approach. Lower the climb threshold and see which flights the detector starts flagging. |
-| [The Comeback Clock](https://pmn123.github.io/the-comeback-clock/) | Down 10 points after the first quarter or the third? Compare comeback rates across 17,558 women’s college basketball games. |
-| [Light Studio](https://pmn123.github.io/light-studio/) | Design an LED animation, change the palette and export the individual RGB frames. |
+I built [HandsFree](https://github.com/PMN123/handsfree-office-v2) for people who find a mouse hard to use. Swiping left with an open hand should take you back a page. Reaching across the keyboard shouldn’t. One clue is whether your middle fingertip is above your wrist.
 
-## A few more builds
+Fingertips can slip out of frame mid-swipe, so I added a tracker that follows all four knuckles together. On the [same 124 recorded swipes](https://github.com/PMN123/handsfree-office-v2/blob/main/docs/VIDEO_TESTS.md) replayed at 15 fps, the revised detector got **105 right, up from 54**.
 
-**[Mac Room Audio](https://github.com/PMN123/mac-room-audio)** turns nearby laptops into synchronized speakers. The fun part was figuring out how to line up the sound at three different seats when each speaker can have only one delay.
+## Down ten at the buzzer
 
-**[Pass the Hat](https://github.com/PMN123/pass-the-hat)** splits a band’s tips down to the cent. Its tests simulate a payout that succeeds but loses its confirmation, so a retry has to avoid paying the same person twice.
+Which buzzer? I checked [17,558 women’s college basketball games](https://github.com/PMN123/the-comeback-clock/blob/main/analysis/METHODS.md). Teams trailing by 10–12 points after the first quarter came back to win **11.1%** of the time. After the third, **5.2%**. [Try another deficit in The Comeback Clock](https://pmn123.github.io/the-comeback-clock/).
 
-**[CivicCalc](https://github.com/PMN123/civiccalc)** answers questions about transit schedules, building models, maps and meter readings. It shows which records went into the calculation.
+## One delay per speaker
 
-**[EarTune](https://github.com/PMN123/eartune)** adjusts stereo balance by frequency on macOS. You can move the bass toward one ear while keeping the vocals centered.
-
-[LinkedIn](https://www.linkedin.com/in/praniilnagaraj) · [Email](mailto:praniil.nagaraj@gmail.com)
+[Mac Room Audio](https://github.com/PMN123/mac-room-audio) turns nearby laptops into speakers. Get the clicks to line up at my desk and they can sound out of sync at yours. I used [linear programming](https://github.com/PMN123/mac-room-audio/blob/main/seat_timing.py) to minimize the worst timing gap across three seats.
