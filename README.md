@@ -2,7 +2,9 @@
 
 I study **computer science and math at Purdue**. My model for tracking astronaut recovery won **[first place](https://www.nasa.gov/hrp/winners-of-nasa-hrps-artemis-ii-data-methodology-challenge/)** in NASA’s Artemis II Human Research Data Methodology Challenge.
 
-**[Project gallery](https://pmn123.github.io/demo-lab/)** · [Flight replay](https://pmn123.github.io/go-around-lab/) · [Tactile charts](https://pmn123.github.io/demo-lab/raised/)
+## [Try 30 projects in your browser →](https://pmn123.github.io/demo-lab/)
+
+No setup or sign-in. [Replay a flight](https://pmn123.github.io/go-around-lab/) or [design a tactile chart](https://pmn123.github.io/demo-lab/raised/).
 
 ![A capsule orbits Earth, an open hand sweeps sideways, and a basketball arcs toward the rim.](art/trajectory.svg)
 
